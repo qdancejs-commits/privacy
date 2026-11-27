@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung – LostMap</title>
+<meta name="description" content="Datenschutzerklärung für die Android-App LostMap.">
+<style>
+  :root {
+    --bg: #f6f7fb;
+    --card: #ffffff;
+    --text: #1d2130;
+    --muted: #5d6475;
+    --border: #e3e6ef;
+    --accent: #6c4cf5;
+    --accent-soft: #efebff;
+    --ok: #13955f;
+    --ok-soft: #e6f6ee;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f1117;
+      --card: #171a23;
+      --text: #e8eaf2;
+      --muted: #9aa1b4;
+      --border: #272b38;
+      --accent: #9b85ff;
+      --accent-soft: #231f3d;
+      --ok: #3fcf8e;
+      --ok-soft: #12261d;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 16px 64px;
+  }
+  header { margin-bottom: 32px; }
+  .app {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 600;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 6px 14px 6px 10px;
+    border-radius: 999px;
+    font-size: 14px;
+    letter-spacing: .02em;
+  }
+  .app svg { width: 18px; height: 18px; }
+  h1 {
+    font-size: clamp(28px, 6vw, 38px);
+    line-height: 1.2;
+    margin: 18px 0 10px;
+    letter-spacing: -.02em;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 15px;
+    margin: 0;
+  }
+  .meta strong { color: var(--text); font-weight: 600; }
+  .highlight {
+    display: flex;
+    gap: 14px;
+    align-items: flex-start;
+    background: var(--ok-soft);
+    border: 1px solid color-mix(in srgb, var(--ok) 30%, transparent);
+    color: var(--text);
+    border-radius: 14px;
+    padding: 16px 18px;
+    margin: 28px 0 8px;
+  }
+  .highlight svg { flex: none; width: 24px; height: 24px; color: var(--ok); margin-top: 2px; }
+  .highlight p { margin: 0; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px 24px 20px;
+    margin-top: 16px;
+  }
+  h2 {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 19px;
+    margin: 0 0 12px;
+    letter-spacing: -.01em;
+  }
+  h2 .num {
+    flex: none;
+    display: inline-grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 9px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 15px;
+    font-weight: 700;
+  }
+  section p { margin: 0 0 10px; }
+  section p:last-child { margin-bottom: 0; }
+  ul.perms {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+  ul.perms li {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 12px 14px;
+  }
+  ul.perms .label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 2px;
+  }
+  ul.perms .desc { color: var(--muted); }
+  ul.rights {
+    margin: 4px 0 12px;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+  ul.rights li {
+    background: var(--accent-soft);
+    color: var(--accent);
+    font-size: 14px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+  a { color: var(--accent); text-decoration: none; font-weight: 600; }
+  a:hover { text-decoration: underline; }
+  footer {
+    color: var(--muted);
+    font-size: 14px;
+    text-align: center;
+    margin-top: 36px;
+  }
+  @media (max-width: 480px) {
+    .wrap { padding-top: 32px; }
+    section { padding: 20px 18px 16px; }
+  }
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <header>
+    <span class="app">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+      LostMap
+    </span>
+    <h1>Datenschutzerklärung</h1>
+    <p class="meta">Stand: <strong>06.11.2026</strong></p>
+    <p class="meta">Verantwortlicher: <strong>Jan Stutz</strong>, Morgartenring 180, E-Mail: <a href="mailto:support@jstutz.it">support@jstutz.it</a></p>
+
+    <div class="highlight">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+      <p>Kurz gesagt: LostMap braucht kein Konto, zeigt keine Werbung und enthält keine Analyse- oder Tracking-Dienste. Deine Notizen, Fotos, Besucht-Status und eigenen Orte bleiben ausschließlich auf deinem Gerät. Aus dem Internet lädt die App nur öffentliche Karten- und Ortsdaten – dein Standort wird dabei nie übertragen.</p>
+    </div>
+  </header>
+
+  <section>
+    <h2><span class="num">1</span>Keine Erhebung personenbezogener Daten durch mich</h2>
+    <p>LostMap hat keinen eigenen Server. Ich erhalte über die App keinerlei Daten von dir. Die App enthält keine Werbung, keine Analyse-, Tracking- oder Absturzberichts-Dienste und benötigt kein Benutzerkonto.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">2</span>Deine Daten bleiben auf deinem Gerät</h2>
+    <p>Folgendes speichert LostMap ausschließlich lokal in der App: Besucht-Status und Besuchsdatum, Wunschliste, persönliche Notizen, eigene Fotos (Kopien der Bilder, die du auswählst), selbst angelegte Orte und deine Einstellungen. Diese Daten werden nicht übertragen und beim Deinstallieren der App gelöscht.</p>
+    <p><strong>Export:</strong> Wenn du in den Einstellungen „Exportieren“ wählst, speichert die App deine persönlichen Daten als JSON-Datei an dem Ort, den du selbst auswählst (ohne die Fotos). Was danach mit der Datei geschieht, bestimmst du.</p>
+    <p><strong>Android-Sicherung:</strong> Hast du auf deinem Gerät die Android-Sicherung aktiviert, kann das System die persönlichen Daten von LostMap (Datenbank, Fotos, Einstellungen) in deine Gerätesicherung bei Google aufnehmen. Das steuert Android bzw. Google, nicht die App. Du kannst die Sicherung in den Systemeinstellungen abschalten.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">3</span>Berechtigungen</h2>
+    <ul class="perms">
+      <li>
+        <span class="label">Standort (genau und ungefähr)</span>
+        <span class="desc">Wird erst abgefragt, wenn du auf „Mein Standort“ tippst oder „Meine Orte“ nach Distanz sortierst. Die Position wird nur auf dem Gerät verwendet, um sie auf der Karte anzuzeigen und Entfernungen zu berechnen. Sie wird weder gespeichert noch übertragen. Die App greift nicht im Hintergrund auf den Standort zu.</span>
+      </li>
+      <li>
+        <span class="label">Internet und Netzwerkstatus</span>
+        <span class="desc">Zum Laden der Kartenkacheln und der öffentlichen Ortsdaten (siehe Punkt 4) und um zu erkennen, ob du offline bist. Ohne Internet bleibt die App mit den bereits gespeicherten Daten voll nutzbar.</span>
+      </li>
+      <li>
+        <span class="label">Fotos</span>
+        <span class="desc">Fotos wählst du über die Fotoauswahl von Android aus. Dafür ist keine Berechtigung nötig, und die App sieht nur die Bilder, die du auswählst. Sie werden in den privaten Speicher der App kopiert.</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">4</span>Öffentliche Karten- und Ortsdaten aus dem Internet</h2>
+    <p>Um Karte und Orte anzuzeigen, verbindet sich dein Gerät direkt mit den Servern der folgenden Anbieter. Dabei erhalten diese technisch notwendige Verbindungsdaten: deine IP-Adresse, Datum und Uhrzeit, die angefragte Adresse (bei der Karte: der angezeigte Kartenausschnitt) sowie eine App-Kennung mit App- und Android-Version. Persönliche Inhalte wie Notizen, Fotos, Besucht-Status oder dein Standort werden nicht gesendet.</p>
+    <ul class="perms">
+      <li>
+        <span class="label">Kartenkacheln – OpenStreetMap Foundation</span>
+        <span class="desc">Die Karte wird von den Servern der OpenStreetMap Foundation geladen. Der Server erfährt dadurch, welchen Kartenausschnitt du ansiehst – zeigst du deinen Standort an, also auch die Umgebung, in der du dich befindest. Geladene Kacheln werden auf dem Gerät zwischengespeichert. <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">Datenschutzerklärung der OSMF</a></span>
+      </li>
+      <li>
+        <span class="label">Bahnstrecken-Ebene – OpenRailwayMap (optional)</span>
+        <span class="desc">Nur wenn du „Bahnstrecken einblenden“ einschaltest (standardmäßig aus), lädt die App zusätzliche Kartenkacheln von den Servern des ehrenamtlichen Projekts OpenRailwayMap. Übertragen werden dieselben Verbindungsdaten wie bei der Karte. <a href="https://www.openrailwaymap.org/" target="_blank" rel="noopener">openrailwaymap.org</a></span>
+      </li>
+      <li>
+        <span class="label">Ortsdaten – Wikidata (Wikimedia Foundation, USA)</span>
+        <span class="desc">Verlassene Bauwerke, Geisterstädte, Wüstungen und Ruinen. <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy" target="_blank" rel="noopener">Datenschutzerklärung der Wikimedia Foundation</a></span>
+      </li>
+      <li>
+        <span class="label">Ortsdaten – urbex-datenbank.ch</span>
+        <span class="desc">Orte und öffentliche Kommentare der Schweizer Urbex-Datenbank. <a href="https://urbex-datenbank.ch/urbex/" target="_blank" rel="noopener">urbex-datenbank.ch</a></span>
+      </li>
+      <li>
+        <span class="label">Ortsdaten – Historic England (bereitgestellt über Esri ArcGIS Online, USA)</span>
+        <span class="desc">Register gefährdeter Baudenkmäler in England. <a href="https://historicengland.org.uk/" target="_blank" rel="noopener">historicengland.org.uk</a> · <a href="https://www.esri.com/en-us/privacy/overview" target="_blank" rel="noopener">Datenschutz bei Esri</a></span>
+      </li>
+      <li>
+        <span class="label">Ortsdaten – Cerema, Cartofriches (Frankreich)</span>
+        <span class="desc">Inventar stillgelegter Brachflächen in Frankreich. <a href="https://www.cerema.fr/" target="_blank" rel="noopener">cerema.fr</a></span>
+      </li>
+    </ul>
+    <p style="margin-top:12px">Die Ortsdaten werden nach der Installation einmal und danach automatisch alle 24 Stunden im WLAN aktualisiert sowie wenn du „Jetzt aktualisieren“ wählst. In den Einstellungen kannst du jede Quelle einzeln abschalten; abgeschaltete Quellen werden nicht mehr abgefragt. Bei Anbietern in den USA findet dabei eine Verbindung in ein Drittland statt.</p>
+    <p>Tippst du auf „Originalseite öffnen“, „Zum Original“ oder „Navigation“, öffnet sich die jeweilige Seite in deinem Browser bzw. deine Navigations-App. Ab dann gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">5</span>Adressen und Länder bestimmen (Geocoder)</h2>
+    <p>Manche Orte haben nur eine Adresse, und für die Statistik „Orte in X Ländern“ braucht die App manchmal das Land eines Ortes. Dafür nutzt LostMap den Geocoding-Dienst deines Android-Systems, der auf den meisten Geräten von Google bereitgestellt wird. Übertragen werden dabei nur die Adresse bzw. die Koordinaten des jeweiligen Ortes – nicht deine eigene Position. Es gilt die <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google-Datenschutzerklärung</a>. Ergebnisse werden auf dem Gerät zwischengespeichert.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">6</span>Kommentare aus den Quellen</h2>
+    <p>Die Kommentare im Tab „Kommentare“ sind öffentliche Beiträge auf der jeweiligen Quellseite. LostMap speichert davon zur Anzeige nur den Namen oder das Kürzel der Autorin bzw. des Autors, den Text, das Datum und den Link zum Original – keine Profilbilder oder weiteren Profildaten. Wird ein Kommentar bei der Quelle gelöscht, löscht die App ihn bei der nächsten Aktualisierung auch lokal. Für Fragen zu einem Kommentar wende dich bitte an die jeweilige Quellseite.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">7</span>Google Play</h2>
+    <p>Beim Download über Google Play verarbeitet Google Daten gemäß der <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google-Datenschutzerklärung</a>. Darauf habe ich keinen Einfluss.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">8</span>Deine Rechte</h2>
+    <p>Du hast nach der DSGVO und dem Schweizer Datenschutzgesetz (DSG) das Recht auf:</p>
+    <ul class="rights">
+      <li>Auskunft</li>
+      <li>Berichtigung</li>
+      <li>Löschung</li>
+      <li>Einschränkung</li>
+      <li>Datenübertragbarkeit</li>
+      <li>Widerspruch</li>
+    </ul>
+    <p>sowie ein Beschwerderecht bei einer Datenschutz-Aufsichtsbehörde. Da die App keine Daten an mich überträgt, liegen bei mir keine Daten über dich vor. Deine lokal gespeicherten Daten kannst du jederzeit selbst löschen – einzeln in der App, vollständig über „App-Daten löschen“ in den Android-Einstellungen oder durch Deinstallieren.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">9</span>Kontakt</h2>
+    <p>Fragen zum Datenschutz: <a href="mailto:support@jstutz.it">support@jstutz.it</a></p>
+  </section>
+
+  <footer>© 2026 Jan Stutz · LostMap</footer>
+
+</main>
+</body>
+</html>
